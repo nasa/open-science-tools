@@ -10,6 +10,6 @@ The license for this repository is available [here](./LICENSE.MD)
 
 ## Resources 
 
-* [NASA Policies and Guidelines for Digitial and  Social Media](https://www.nasa.gov/nasa-policies-and-guidelines-for-digital-and-social-media/)
+* [NASA Policies and Guidelines for Digital and  Social Media](https://www.nasa.gov/nasa-policies-and-guidelines-for-digital-and-social-media/)
 
-* [NASA Policiies](https://nodis3.gsfc.nasa.gov/main_lib.cfm)
+* [NASA Policies](https://nodis3.gsfc.nasa.gov/main_lib.cfm)
